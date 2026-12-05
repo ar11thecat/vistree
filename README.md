@@ -18,7 +18,6 @@ vistree
 
 ### example output
 ```
-~/deBruijnAssembler$ vistree
 ├── .git
 │   └── ... [11]
 ├── .gitignore
