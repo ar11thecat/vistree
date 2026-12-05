@@ -18,15 +18,15 @@ vistree
 
 ### example output
 ```
-deBruijnAssembler/
-├── .git/
+~/deBruijnAssembler$ vistree
+├── .git
 │   └── ... [11]
 ├── .gitignore
-├── data/
+├── data
 │   ├── aromatase_aa.fasta
 │   └── aromatase_dna.fasta
-└── src/
-    ├── __pycache__/
+└── src
+    ├── __pycache__
     │   └── ... [6]
     ├── graph.py
     ├── main.py
