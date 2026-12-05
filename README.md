@@ -3,7 +3,7 @@ Simple bash script that helps visualize the file tree inside a directory.
 If you ever found yourself stuck in a loop of `ls` and `cd` and `ls` again, this is the tool for you!
 
 ### how to install
-Start from the directory where you have the file:
+Start from the directory where you have the `vistree.sh` file:
 ```
 chmod +x vistree.sh
 sudo mv vistree.sh /usr/local/bin/vistree
