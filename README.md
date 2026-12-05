@@ -1,4 +1,4 @@
-# Welcome to vistree!
+## Ready to vistree?
 Simple bash script that helps visualize the file tree inside a directory.
 If you ever found yourself stuck in a loop of `ls` and `cd` and `ls` again, this is the tool for you!
 
