@@ -13,7 +13,7 @@ rec_nav () {
     local Size=$((($NChildren+1)**$Nesting));
 
     if (($Size > 100)); then
-        echo "$LeadingSpace└── ...";
+        echo "$LeadingSpace└── ... [$NChildren]";
     else
         local count=0;
         for Child in $Children; do
